@@ -19,3 +19,5 @@ yarn start
 **At `localhost:3001`, you will see:**
 
 ![image](https://user-images.githubusercontent.com/61474884/84844976-7523f200-b000-11ea-9ec0-6f81b8ec4273.png)
+
+Whenever you make a change to the back end code, the server should re-compile automatically, and you do not have to terminate and restart it.
