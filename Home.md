@@ -1,4 +1,4 @@
-# Code Community
+# Coder Community
 ## Front End (React, Redux) Port 3000
 ```bash
 cd frontend
