@@ -1,12 +1,12 @@
 # Code Community
-## Front End (React, Redux)
+## Front End (React, Redux) Port 3000
 ```bash
 cd frontend
 yarn install
 yarn start
 ```
 
-## Back End (Node, Mongoose)
+## Back End (Node, Mongoose) Port 3001
 ```bash
 cd backend
 yarn install
